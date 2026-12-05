@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 🔥 Version 1.5.1 (December 18, 2026)
+### ✨ Add:
+- Add new character in GI v7.3 : **Anastasya Feodorovna Snezhnaya & Danica**.
+
 ## Version 1.5.0 (November 12, 2026)
 major: comprehensive redesign of settings modal & audio controls, full state persistence & new HSR character
 
@@ -141,7 +145,7 @@ refactor: unify core engines, streamline HUD styles & fix layout issues
 - Rename 'setting copy.html' to 'setting.html' across GI and HSR features and update iframe sources.
 - Fix unclosed HTML tags and CSS selector mismatch (.page-container vs #page-container).
 
-## 🔥 Version 1.2.20 (August 26, 2026)
+## Version 1.2.20 (August 26, 2026)
 ### ✨ Add:
 - Add new character in HSR v4.5 : **Robin - Summeretto & Aventurine - Waveflair**.
 

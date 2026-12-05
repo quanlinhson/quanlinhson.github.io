@@ -76,6 +76,16 @@ const GenshinCharacter = [
         "selected": false
     },
     {
+        "id": 124,
+        "fullName": "Anastasya",
+        "shortName": "Anastasya",
+        "stars": 5,
+        "elements": ["cryo"],
+        "weapon": "bow",
+        "gender": ["F"],
+        "selected": false,
+    },
+    {
         "id": 1,
         "fullName": "Arataki Itto",
         "shortName": "Itto",
@@ -309,6 +319,16 @@ const GenshinCharacter = [
         "elements": ['hydro'],
         "weapon": 'sword',
         "gender": ['M'],
+        "selected": false,
+    },
+        {
+        "id": 125,
+        "fullName": "Danica",
+        "shortName": "Danica",
+        "stars": 5,
+        "elements": ["electro"],
+        "weapon": "claymore",
+        "gender": ["F"],
         "selected": false,
     },
     {
