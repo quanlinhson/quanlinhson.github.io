@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 🔥 Version 1.5.2 (December 23, 2026)
+### ✨ Add:
+- Add new character in HSR v4.8 : **Ellen Joe & Astra Yao**.
+
 ## 🔥 Version 1.5.1 (December 18, 2026)
 ### ✨ Add:
 - Add new character in GI v7.3 : **Anastasya Feodorovna Snezhnaya & Danica**.
