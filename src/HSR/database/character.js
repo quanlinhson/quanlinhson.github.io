@@ -89,6 +89,16 @@ export const HSRCharacter = [
         "image_path": "asta.webp",
         "selected": false
     },
+        {
+        "id": 96,
+        "name": "Astra Yao",
+        "full_name": "Astra Yao",
+        "stars": 5,
+        "elements": "Quantum",
+        "path": "Harmony",
+        "image_path": "astra_yao.webp",
+        "selected": false
+    },
     {
         "id": 7,
         "name": "Aventurine",
@@ -247,6 +257,16 @@ export const HSRCharacter = [
         "elements": "Imaginary",
         "path": "TheHunt",
         "image_path": "drratio.webp",
+        "selected": false
+    },
+    {
+        "id": 95,
+        "name": "Ellen Joe",
+        "full_name": "Ellen Joe",
+        "stars": 5,
+        "elements": "Ice",
+        "path": "Destruction",
+        "image_path": "ellen.webp",
         "selected": false
     },
     {
